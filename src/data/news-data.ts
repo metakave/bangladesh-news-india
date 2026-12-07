@@ -71,22 +71,22 @@ export const CATEGORIES = [
 ];
 
 export const SCANNER_STATS = {
-  "lastScannedAtBn": "২৬ নভেম্বর, ২০২৬ এ ১১:১৫ PM",
-  "lastScannedAtEn": "26 Nov 2026, 11:15 pm",
-  "totalScanned24h": 5413,
-  "bangladeshMatches": 2031,
+  "lastScannedAtBn": "৭ ডিসেম্বর, ২০২৬ এ ৮:০৫ PM",
+  "lastScannedAtEn": "7 Dec 2026, 08:05 pm",
+  "totalScanned24h": 5345,
+  "bangladeshMatches": 1742,
   "sentimentDistribution": {
-    "positive": 25,
-    "neutral": 48,
+    "positive": 22,
+    "neutral": 51,
     "negative": 27
   },
   "bureauDistribution": {
-    "delhi": 47,
+    "delhi": 46,
     "kolkata": 30,
     "mumbai": 12,
     "tripura": 5,
     "assam": 3,
-    "siliguri": 3
+    "siliguri": 4
   },
   "languageDistribution": {
     "english": 48,
@@ -101,6 +101,50 @@ export const SCANNER_STATS = {
 };
 
 export const BREAKING_NEWS_ALERTS: BreakingAlert[] = [
+  {
+    "id": "alert-140",
+    "headlineBn": "শেখ হাসিনার দেশে ফেরার আলোচনায় হঠাৎ গুরুত্ব পেল উত্তরবঙ্গের চ্যাংরাবান্ধা স্থলবন্দর — ইন্ডিয়া টুডে",
+    "headlineEn": "India Today: West Bengal's Changrabandha Land Port in Focus Ahead of Hasina's Return",
+    "timeAgoBn": "১০ মিনিট আগে",
+    "timeAgoEn": "10 mins ago",
+    "sourceName": "India Today",
+    "sourceBureau": "Delhi",
+    "sentiment": "neutral",
+    "url": "https://www.indiatoday.in/india/story/sheikh-hasina-return-changrabandha-land-port-bangladesh-border-route-3055611-2026-12-07"
+  },
+  {
+    "id": "alert-141",
+    "headlineBn": "বাংলাদেশে চীনের ১ বিলিয়ন ডলারের নদী নিয়ন্ত্রণ প্রকল্প ঠেকাতে ভারতের পাল্টা উদ্যোগ — দ্য নিউ ইন্ডিয়ান এক্সপ্রেস",
+    "headlineEn": "The New Indian Express: India Moves to Thwart USD 1 Billion China-Bangladesh River Plan",
+    "timeAgoBn": "২৫ মিনিট আগে",
+    "timeAgoEn": "25 mins ago",
+    "sourceName": "The New Indian Express",
+    "sourceBureau": "Delhi",
+    "sentiment": "neutral",
+    "url": "https://www.newindianexpress.com/india/2026/Dec/07/india-moves-to-thwart-usd-1-billion-china-bangladesh-river-control-plan"
+  },
+  {
+    "id": "alert-142",
+    "headlineBn": "ফুলবাড়ি-চ্যাংরাবান্ধা সীমান্ত পরিদর্শন আওয়ামী লীগ নেতাদের, সতর্ক বিএসএফ-বিজিবি — সংবাদ প্রতিদিন",
+    "headlineEn": "Sangbad Pratidin: Awami League Leaders Survey Phulbari Border Ahead of Hasina Return",
+    "timeAgoBn": "৪০ মিনিট আগে",
+    "timeAgoEn": "40 mins ago",
+    "sourceName": "Sangbad Pratidin",
+    "sourceBureau": "Kolkata",
+    "sentiment": "neutral",
+    "url": "https://www.sangbadpratidin.in/bengal/awami-league-leaders-visited-the-phulbari-border/pid/1462967/"
+  },
+  {
+    "id": "alert-143",
+    "headlineBn": "ভারতে স্বর্ণ চোরাচালানের ২৩ শতাংশই বাংলাদেশ সীমান্ত দিয়ে আসছে: ডিআরআই — দ্য আসাম ট্রিবিউন",
+    "headlineEn": "The Assam Tribune: 23% of Gold Smuggling Seizures in India Traced to Bangladesh Border",
+    "timeAgoBn": "১ ঘণ্টা আগে",
+    "timeAgoEn": "1 hour ago",
+    "sourceName": "Assam Tribune",
+    "sourceBureau": "Assam",
+    "sentiment": "negative",
+    "url": "https://assamtribune.com/national/bangladesh-emerges-as-key-source-of-smuggled-gold-in-india-23-of-seizures-traced-to-it-dri-1623605"
+  },
   {
     "id": "alert-136",
     "headlineBn": "শেখ হাসিনার প্রত্যাবর্তনের আগে তারেক রহমান সরকারকে প্রাক্তন পেন্টাগন কর্মকর্তার কড়া হুঁশিয়ারি — এনডিটিভি",
@@ -276,54 +320,587 @@ export const BREAKING_NEWS_ALERTS: BreakingAlert[] = [
     "sourceBureau": "Tripura",
     "sentiment": "positive",
     "url": "https://tripuratimes.com/ttimes/bsf-jawan-returns-to-india-after-detention-by-bgb-in-bangladesh-border-issue-resolved-through-flag-meeting-43200.html"
-  },
-  {
-    "id": "alert-122",
-    "headlineBn": "‘গঙ্গা জলচুক্তি নবায়ন ও সংযোগ নিয়ে প্রাতিষ্ঠানিক ব্যবস্থা বহাল রয়েছে’: ভারতের বিদেশ মন্ত্রক — দ্য হিন্দু",
-    "headlineEn": "The Hindu: Weeks Before Expiry of Ganga Water Treaty, MEA Affirms Structured Mechanism Remains Active",
-    "timeAgoBn": "১০ মিনিট আগে",
-    "timeAgoEn": "10 mins ago",
-    "sourceName": "The Hindu",
-    "sourceBureau": "Delhi",
-    "sentiment": "positive",
-    "url": "https://www.thehindu.com/news/national/weeks-before-expiry-of-ganga-water-treaty-mea-says-structured-mechanism-remains-in-place-for-pact/article71661782.ece"
-  },
-  {
-    "id": "alert-123",
-    "headlineBn": "বাংলাদেশে পোশাক শ্রমিকদের ভয়াবহ বিক্ষোভ, গাজীপুর ও সাভারে পরিস্থিতি নিয়ন্ত্রণে নামল বিজিবি — সংবাদ প্রতিদিন",
-    "headlineEn": "Sangbad Pratidin: Violent Garment Wage Protests Shut Hundreds of Factories in Bangladesh; BGB Deployed",
-    "timeAgoBn": "২৫ মিনিট আগে",
-    "timeAgoEn": "25 mins ago",
-    "sourceName": "Sangbad Pratidin",
-    "sourceBureau": "Kolkata",
-    "sentiment": "negative",
-    "url": "https://www.sangbadpratidin.in/bangladesh/bgb-controlling-bangladesh-situation-as-protest-going-on/pid/1412351/"
-  },
-  {
-    "id": "alert-124",
-    "headlineBn": "ত্রিপুরা সীমান্তে বিএসএফ জওয়ানদের ওপর অতর্কিত হামলার ঘটনায় আটজন গ্রেপ্তার — ত্রিপুরা টাইমস",
-    "headlineEn": "Tripura Times: Eight Arrested for Attacking BSF Personnel Along India-Bangladesh Border in Tripura",
-    "timeAgoBn": "৪০ মিনিট আগে",
-    "timeAgoEn": "40 mins ago",
-    "sourceName": "Tripura Times",
-    "sourceBureau": "Tripura",
-    "sentiment": "neutral",
-    "url": "https://tripuratimes.com/ttimes/eight-arrested-for-attacking-bsf-personnel-along-india-bangladesh-border-in-tripura-42883.html"
-  },
-  {
-    "id": "alert-125",
-    "headlineBn": "মজুরি বৃদ্ধির দাবিতে ঢাকায় পোশাক শ্রমিকদের ব্যাপক আন্দোলন, শত শত কারখানা বন্ধ — উইয়ন নিউজ",
-    "headlineEn": "WION: Dhaka: Garment Workers Continue Massive Demonstrations for Wage Hikes as Factories Shut Down",
-    "timeAgoBn": "১ ঘণ্টা আগে",
-    "timeAgoEn": "1 hour ago",
-    "sourceName": "WION",
-    "sourceBureau": "Delhi",
-    "sentiment": "neutral",
-    "url": "https://www.youtube.com/watch?v=lz7UzOyKLug"
   }
 ];
 
 export const SCANNED_NEWS_ITEMS: NewsItem[] = [
+  {
+    "id": "news-20261207-001",
+    "slug": "india-today-changrabandha-land-port-hasina-return-route-focus",
+    "title": "Why a lesser-known Bengal port is in focus ahead of Hasina's return to Bangladesh - India Today",
+    "englishTitle": "India Today: Why West Bengal's Changrabandha Land Port Is in Spotlight Ahead of Sheikh Hasina's Return",
+    "banglaTitle": "শেখ হাসিনার দেশে ফেরার ঘোষণায় হঠাৎ আলোচনায় উত্তরবঙ্গের চ্যাংরাবান্ধা স্থলবন্দর: ইন্ডিয়া টুডে",
+    "summaryBn": "ইন্ডিয়া টুডের প্রতিবেদনে জানানো হয়েছে, শেখ হাসিনার সম্ভাব্য স্থলপথে বাংলাদেশে ফেরার আলোচনায় পশ্চিমবঙ্গের কোচবিহার জেলার চ্যাংরাবান্ধা স্থলবন্দর হঠাৎ করেই বিশেষ গুরুত্ব পাচ্ছে। সম্প্রতি আওয়ামী লীগের শীর্ষ নেতাদের একটি প্রতিনিধিদল চ্যাংরাবান্ধা ও ফুলবাড়ি সীমান্ত পরিদর্শন করায় ভারত ও বাংলাদেশের নিরাপত্তা মহলে তৎপরতা বেড়েছে।",
+    "summaryEn": "India Today examines why the quiet Changrabandha land port in West Bengal's Cooch Behar district has drawn intense strategic attention after Awami League delegations surveyed border crossing points ahead of Sheikh Hasina's planned return to Bangladesh.",
+    "keyPointsBn": [
+      "চ্যাংরাবান্ধা ও বুড়িমারী স্থলবন্দর পরিদর্শন করেছে আওয়ামী লীগের প্রতিনিধিদল",
+      "ডিসেম্বরের শেষ নাগাদ স্থলপথে শেখ হাসিনার প্রত্যাবর্তনের জল্পনা তুঙ্গে",
+      "সীমান্তবর্তী এলাকায় বিএসএফ ও বিজিবির নিরাপত্তা নজরদারি বৃদ্ধি"
+    ],
+    "keyPointsEn": [
+      "Awami League leaders survey Changrabandha-Burimari border crossing corridor",
+      "Speculation mounts over a possible overland return by Sheikh Hasina before year-end",
+      "Heightened border security alerts issued along North Bengal frontier checkpoints"
+    ],
+    "category": "border",
+    "categoryLabelBn": "সীমান্ত ও নিরাপত্তা",
+    "categoryLabelEn": "Border & Security",
+    "sentiment": "neutral",
+    "sentimentReasonBn": "সীমান্ত স্থলবন্দরের কৌশলগত গুরুত্ব ও নিরাপত্তা প্রস্তুতি নিয়ে তথ্যভিত্তিক প্রতিবেদন।",
+    "sentimentReasonEn": "Factual reporting on the strategic importance of the Changrabandha border corridor.",
+    "source": {
+      "name": "India Today",
+      "bureau": "Delhi",
+      "language": "English",
+      "originalUrl": "https://www.indiatoday.in/india/story/sheikh-hasina-return-changrabandha-land-port-bangladesh-border-route-3055611-2026-12-07",
+      "originalHeadline": "Why a lesser-known Bengal port is in focus ahead of Hasina's return to Bangladesh",
+      "scannedAt": "2026-12-07T14:05:00.000Z"
+    },
+    "publishedAt": "2026-12-07T13:30:00.000Z",
+    "readTimeBn": "৪ মিনিট পড়া",
+    "readTimeEn": "4 min read",
+    "imageUrl": "/images/sheikh-hasina-feature.jpg",
+    "mediaFormat": "rss",
+    "isLeadStory": true,
+    "isTrending": true,
+    "isBreaking": true,
+    "tags": [
+      "India Today",
+      "Sheikh Hasina",
+      "Changrabandha",
+      "Border",
+      "Delhi Bureau"
+    ]
+  },
+  {
+    "id": "news-20261207-002",
+    "slug": "new-indian-express-india-thwart-china-bangladesh-river-control-plan",
+    "title": "India moves to thwart USD 1 billion China-Bangladesh river control plan - The New Indian Express",
+    "englishTitle": "The New Indian Express: New Delhi Moves to Counter USD 1 Billion China-Backed River Project in Bangladesh",
+    "banglaTitle": "বাংলাদেশে চীনের ১ বিলিয়ন ডলারের নদী নিয়ন্ত্রণ প্রকল্প ঠেকাতে কূটনৈতিক ও কারিগরি উদ্যোগ ভারতের: দ্য নিউ ইন্ডিয়ান এক্সপ্রেস",
+    "summaryBn": "দ্য নিউ ইন্ডিয়ান এক্সপ্রেসের প্রতিবেদনে জানা গেছে, বাংলাদেশে তিস্তা ও অভিন্ন নদী ব্যবস্থাপনায় চীনের ১ বিলিয়ন ডলারের প্রকল্প প্রভাব মোকাবিলায় নয়াদিল্লি পাল্টা কারিগরি ও কূটনৈতিক প্রস্তাব এগিয়ে নিচ্ছে। গঙ্গা জলবণ্টন চুক্তির মেয়াদ শেষ হওয়ার প্রাক্কালে আঞ্চলিক জল-নিরাপত্তা নিয়ে দিল্লির তৎপরতা বেড়েছে।",
+    "summaryEn": "The New Indian Express reports that India is advancing strategic diplomatic and technical counter-initiatives to thwart Beijing's USD 1 billion river management plan in Bangladesh as the 1996 Ganges Water Treaty nears expiration.",
+    "keyPointsBn": [
+      "বাংলাদেশের নদী প্রকল্পে চীনের ১ বিলিয়ন ডলারের প্রভাব মোকাবিলায় ভারতের কৌশলগত পদক্ষেপ",
+      "গঙ্গা জলবণ্টন চুক্তির মেয়াদ শেষের আগে দ্বিপাক্ষিক কারিগরি আলোচনার গুরুত্ব বৃদ্ধি",
+      "উত্তর-পূর্ব ভারত ও শিলিগুড়ি করিডোরের জল-নিরাপত্তা নিশ্চিত করতে দিল্লির নজরদারি"
+    ],
+    "keyPointsEn": [
+      "India counters China's USD 1 billion river management influence in Bangladesh",
+      "Strategic urgency grows ahead of the 1996 Ganges Water Sharing Treaty expiry",
+      "New Delhi prioritizes hydro-security near the Siliguri Corridor and Northeast"
+    ],
+    "category": "diplomacy",
+    "categoryLabelBn": "কূটনীতি ও ভূ-রাজনীতি",
+    "categoryLabelEn": "Diplomacy & Geopolitics",
+    "sentiment": "neutral",
+    "sentimentReasonBn": "আঞ্চলিক জল-কূটনীতি ও ভূ-রাজনৈতিক প্রতিযোগিতা নিয়ে বিশ্লেষণাত্মক প্রতিবেদন।",
+    "sentimentReasonEn": "Strategic coverage of regional hydro-diplomacy and geopolitical competition.",
+    "source": {
+      "name": "The New Indian Express",
+      "bureau": "Delhi",
+      "language": "English",
+      "originalUrl": "https://www.newindianexpress.com/india/2026/Dec/07/india-moves-to-thwart-usd-1-billion-china-bangladesh-river-control-plan",
+      "originalHeadline": "India moves to thwart USD 1 billion China-Bangladesh river control plan",
+      "scannedAt": "2026-12-07T14:05:00.000Z"
+    },
+    "publishedAt": "2026-12-07T12:45:00.000Z",
+    "readTimeBn": "৪ মিনিট পড়া",
+    "readTimeEn": "4 min read",
+    "imageUrl": "/images/teesta-river-barrage-jrc.jpg",
+    "mediaFormat": "rss",
+    "isLeadStory": false,
+    "isTrending": true,
+    "isBreaking": true,
+    "tags": [
+      "New Indian Express",
+      "Ganga Treaty",
+      "Teesta",
+      "China",
+      "Diplomacy"
+    ]
+  },
+  {
+    "id": "news-20261207-003",
+    "slug": "sangbad-pratidin-awami-league-leaders-visit-phulbari-border-hasina-return",
+    "title": "উত্তর না দক্ষিণ, কোন পথে বাংলাদেশ যাবেন হাসিনা! ফুলবাড়ি সীমান্ত ঘুরে কী বার্তা দিল আওয়ামী লীগ - Sangbad Pratidin",
+    "englishTitle": "Sangbad Pratidin: Awami League Leaders Survey Phulbari Border Ahead of Sheikh Hasina's Planned Return",
+    "banglaTitle": "উত্তর না দক্ষিণ, কোন পথে বাংলাদেশ যাবেন হাসিনা! ফুলবাড়ি সীমান্ত ঘুরে কী বার্তা দিল আওয়ামী লীগ: সংবাদ প্রতিদিন",
+    "summaryBn": "সংবাদ প্রতিদিনের প্রতিবেদনে জানানো হয়েছে, শেখ হাসিনার দেশে ফেরার প্রস্তুতি হিসেবে আওয়ামী লীগের একাধিক নেতা শিলিগুড়ি সংলগ্ন ফুলবাড়ি সীমান্ত পরিদর্শন করেছেন। উত্তরবঙ্গ না দক্ষিণবঙ্গ—কোন স্থলবন্দর দিয়ে তিনি দেশে ফিরবেন, তা নিয়ে রাজনৈতিক মহলে জোর জল্পনা চলছে।",
+    "summaryEn": "Sangbad Pratidin reports that Awami League leaders visited the Phulbari border checkpoint near Siliguri to assess overland logistics as speculation intensifies over which West Bengal border route Sheikh Hasina may use to return to Bangladesh.",
+    "keyPointsBn": [
+      "শিলিগুড়ির ফুলবাড়ি ভারত-বাংলাদেশ সীমান্ত পরিদর্শন করলেন আওয়ামী লীগ নেতারা",
+      "স্থলপথে প্রত্যাবর্তনের সম্ভাব্য রুট নিয়ে পশ্চিমবঙ্গ ও বাংলাদেশে ব্যাপক আলোচনা",
+      "সীমান্ত এলাকায় আইনশৃঙ্খলা ও নিরাপত্তা পরিস্থিতি খতিয়ে দেখছে বিএসএফ"
+    ],
+    "keyPointsEn": [
+      "Awami League delegation inspects the Phulbari border post near Siliguri",
+      "Intense debate over northern vs southern Bengal border routes for Hasina's return",
+      "BSF maintains close watch on border movement and local political activity"
+    ],
+    "category": "border",
+    "categoryLabelBn": "সীমান্ত ও নিরাপত্তা",
+    "categoryLabelEn": "Border & Security",
+    "sentiment": "neutral",
+    "sentimentReasonBn": "সীমান্ত পরিদর্শন ও প্রত্যাবর্তন পরিকল্পনা নিয়ে মাঠপর্যায়ের তথ্যভিত্তিক প্রতিবেদন।",
+    "sentimentReasonEn": "Ground-level reporting on border visits and return logistics.",
+    "source": {
+      "name": "Sangbad Pratidin",
+      "bureau": "Kolkata",
+      "language": "Bengali",
+      "originalUrl": "https://www.sangbadpratidin.in/bengal/awami-league-leaders-visited-the-phulbari-border/pid/1462967/",
+      "originalHeadline": "উত্তর না দক্ষিণ, কোন পথে বাংলাদেশ যাবেন হাসিনা! ফুলবাড়ি সীমান্ত ঘুরে কী বার্তা দিল আওয়ামী লীগ",
+      "scannedAt": "2026-12-07T14:05:00.000Z"
+    },
+    "publishedAt": "2026-12-07T12:00:00.000Z",
+    "readTimeBn": "৩ মিনিট পড়া",
+    "readTimeEn": "3 min read",
+    "imageUrl": "/images/sheikh-hasina-feature.jpg",
+    "mediaFormat": "rss",
+    "isLeadStory": false,
+    "isTrending": true,
+    "isBreaking": false,
+    "tags": [
+      "সংবাদ প্রতিদিন",
+      "শেখ হাসিনা",
+      "ফুলবাড়ি সীমান্ত",
+      "আওয়ামী লীগ",
+      "কলকাতা ব্যুরো"
+    ]
+  },
+  {
+    "id": "news-20261207-004",
+    "slug": "the-wall-hasina-changes-mobile-numbers-awami-league-eavesdropping-alert",
+    "title": "আড়িপাতার সমস্যায় নিয়মিত মোবাইল নম্বর, সেট বদল করেন হাসিনা - TheWall",
+    "englishTitle": "The Wall: Sheikh Hasina Regularly Changes Phones; Awami League Issues Code-Word Alert Over Eavesdropping",
+    "banglaTitle": "আড়িপাতার আশঙ্কায় নিয়মিত মোবাইল নম্বর ও সেট বদল করেন হাসিনা, কর্মীদের সতর্কবার্তা আওয়ামী লীগের: দ্য ওয়াল",
+    "summaryBn": "দ্য ওয়ালের প্রতিবেদনে জানা গেছে, গোয়েন্দা সংস্থার আড়িপাতার আশঙ্কায় শেখ হাসিনা নিয়মিত তাঁর মোবাইল ফোন ও নম্বর পরিবর্তন করেন। পাশাপাশি আওয়ামী লীগের পক্ষ থেকে দলীয় কর্মীদের ফোনে কথাবার্তায় 'মুজিব', 'হাসিনা', 'জয় বাংলা' বা 'নেত্রী'র মতো শব্দ এড়িয়ে চলার পরামর্শ দেওয়া হয়েছে।",
+    "summaryEn": "The Wall reports that Sheikh Hasina frequently changes mobile handsets and phone numbers amid intelligence surveillance concerns, while Awami League leaders have advised cadres to avoid sensitive keywords on phone calls.",
+    "keyPointsBn": [
+      "আড়িপাতার আশঙ্কায় নিয়মিত মোবাইল সেট ও নম্বর বদল করছেন শেখ হাসিনা",
+      "ফোনে 'মুজিব', 'হাসিনা', 'জয় বাংলা' শব্দ ব্যবহারে সতর্কতা জারি আওয়ামী লীগের",
+      "ডিজিটাল নজরদারি এড়াতে সাংগঠনিক যোগাযোগে বাড়তি গোপনীয়তা"
+    ],
+    "keyPointsEn": [
+      "Sheikh Hasina regularly swaps devices and numbers over surveillance fears",
+      "Awami League advises cadres to avoid sensitive political terms in phone calls",
+      "Party tightens operational communication security ahead of year-end plans"
+    ],
+    "category": "politics",
+    "categoryLabelBn": "রাজনীতি ও শাসনব্যবস্থা",
+    "categoryLabelEn": "Politics & Governance",
+    "sentiment": "neutral",
+    "sentimentReasonBn": "আওয়ামী লীগের অভ্যন্তরীণ সাংগঠনিক নিরাপত্তা ও যোগাযোগ কৌশল নিয়ে তথ্যভিত্তিক প্রতিবেদন।",
+    "sentimentReasonEn": "Detailed reporting on internal communication security protocols within the Awami League.",
+    "source": {
+      "name": "The Wall",
+      "bureau": "Kolkata",
+      "language": "Bengali",
+      "originalUrl": "https://www.thewall.in/bangladesh/awami-league-advises-against-using-terms-like-mujib-hasina-joy-bangla-and-netri-leader-in-mobile-phone-conversations-citing-concerns-over-intelligence-agencies-eavesdropping/tid/211270",
+      "originalHeadline": "আড়িপাতার সমস্যায় নিয়মিত মোবাইল নম্বর, সেট বদল করেন হাসিনা",
+      "scannedAt": "2026-12-07T14:05:00.000Z"
+    },
+    "publishedAt": "2026-12-07T11:30:00.000Z",
+    "readTimeBn": "৩ মিনিট পড়া",
+    "readTimeEn": "3 min read",
+    "imageUrl": "/images/sheikh-hasina-feature.jpg",
+    "mediaFormat": "rss",
+    "isLeadStory": false,
+    "isTrending": false,
+    "isBreaking": false,
+    "tags": [
+      "The Wall",
+      "শেখ হাসিনা",
+      "আওয়ামী লীগ",
+      "কলকাতা ব্যুরো",
+      "ওপার বাংলা"
+    ]
+  },
+  {
+    "id": "news-20261207-005",
+    "slug": "tv9-bangla-hasina-human-shield-phulbari-changrabandha-bsf-bgb",
+    "title": "Sheikh Hasina Return: মানবঢাল করে নিয়ে যাওয়া হবে হাসিনাকে? ফুলবাড়ি-চ্যাঙরাবান্ধা পরিদর্শনে আওয়ামী লিগ - TV9 Bangla",
+    "englishTitle": "TV9 Bangla: BSF and BGB Step Up Vigilance as Awami League Inspects Phulbari-Changrabandha Borders",
+    "banglaTitle": "মানবঢাল তৈরি করে বাংলাদেশে ফিরবেন হাসিনা? ফুলবাড়ি-চ্যাংরাবান্ধা পরিদর্শনে আওয়ামী লীগ, সতর্ক বিএসএফ-বিজিবি: টিভি৯ বাংলা",
+    "summaryBn": "টিভি৯ বাংলার প্রতিবেদনে বলা হয়েছে, শেখ হাসিনার সম্ভাব্য স্থলপথের যাত্রায় হাজার হাজার কর্মী-সমর্থককে সীমান্তে জড়ো করে মানবঢাল তৈরির পরিকল্পনার গুঞ্জন উঠেছে। ফুলবাড়ি ও চ্যাংরাবান্ধা সীমান্ত পরিদর্শনের পর বিএসএফ ও বিজিবি উভয় বাহিনীই সীমান্তে নজরদারি বহুগুণ বাড়িয়ে দিয়েছে।",
+    "summaryEn": "TV9 Bangla reports that both BSF and BGB have intensified patrols along the Phulbari and Changrabandha border points following Awami League visits and rumors of mass supporter mobilization to escort Sheikh Hasina across the border.",
+    "keyPointsBn": [
+      "দার্জিলিং ও কোচবিহারের ফুলবাড়ি-চ্যাংরাবান্ধা সীমান্তে বিএসএফ-বিজিবির কড়া নজরদারি",
+      "সীমান্তে বিপুল জনসমাগম ঘটিয়ে শেখ হাসিনাকে বরণ করার পরিকল্পনার জল্পনা",
+      "উত্তরবঙ্গ সীমান্তে যেকোনো অনাকাঙ্ক্ষিত পরিস্থিতি এড়াতে বাড়তি বাহিনী মোতায়েন"
+    ],
+    "keyPointsEn": [
+      "BSF and BGB heighten vigilance at Phulbari and Changrabandha border crossings",
+      "Reports suggest plans for massive supporter gatherings along the frontier",
+      "Extra security forces positioned in North Bengal to prevent border flashpoints"
+    ],
+    "category": "border",
+    "categoryLabelBn": "সীমান্ত ও নিরাপত্তা",
+    "categoryLabelEn": "Border & Security",
+    "sentiment": "negative",
+    "sentimentReasonBn": "সীমান্তে গণজমায়েতের আশঙ্কায় বিএসএফ ও বিজিবির মধ্যে উচ্চ সতর্কতা ও উত্তেজনা বৃদ্ধি।",
+    "sentimentReasonEn": "Potential mass mobilization at border checkpoints raises security concerns.",
+    "source": {
+      "name": "TV9 Bangla",
+      "bureau": "Siliguri",
+      "language": "Bengali",
+      "originalUrl": "https://tv9bangla.com/west-bengal/darjeeling/sheikh-hasina-may-return-by-west-bengal-border-bsf-bgb-increased-1366266.html",
+      "originalHeadline": "Sheikh Hasina Return: মানবঢাল করে নিয়ে যাওয়া হবে হাসিনাকে? ফুলবাড়ি-চ্যাঙরাবান্ধা পরিদর্শনে আওয়ামী লিগ",
+      "scannedAt": "2026-12-07T14:05:00.000Z"
+    },
+    "publishedAt": "2026-12-07T11:00:00.000Z",
+    "readTimeBn": "৩ মিনিট পড়া",
+    "readTimeEn": "3 min read",
+    "imageUrl": "/images/sheikh-hasina-feature.jpg",
+    "mediaFormat": "rss",
+    "isLeadStory": false,
+    "isTrending": false,
+    "isBreaking": false,
+    "tags": [
+      "TV9 Bangla",
+      "Siliguri Bureau",
+      "Phulbari",
+      "Changrabandha",
+      "BSF",
+      "Sheikh Hasina"
+    ]
+  },
+  {
+    "id": "news-20261207-006",
+    "slug": "jagran-siliguri-sheikh-hasina-return-december-31-phulbari-border",
+    "title": "शेख हसीना की 31 दिसंबर तक वतन वापसी का दावा, फूलबाड़ी सीमा पर बढ़ी राजनीतिक हलचल - Jagran",
+    "englishTitle": "Dainik Jagran: Claims of Sheikh Hasina Returning by December 31 Trigger Political Buzz at Phulbari Border",
+    "banglaTitle": "৩১ ডিসেম্বরের মধ্যে শেখ হাসিনার দেশে ফেরার দাবি, শিলিগুড়ির ফুলবাড়ি সীমান্তে রাজনৈতিক তৎপরতা তুঙ্গে: দৈনিক জাগরণ",
+    "summaryBn": "দৈনিক জাগরণের শিলিগুড়ি ব্যুরোর খবরে বলা হয়েছে, আওয়ামী লীগের নেতারা দাবি করেছেন যে শেখ হাসিনা আগামী ৩১ ডিসেম্বরের মধ্যে বাংলাদেশে ফিরতে পারেন। ফুলবাড়ি ও বাংলাবান্ধা সীমান্তে এই দাবিকে কেন্দ্র করে রাজনৈতিক তৎপরতা ও গোয়েন্দা নজরদারি ব্যাপকভাবে বেড়েছে।",
+    "summaryEn": "Dainik Jagran's Siliguri bureau reports heightened political and security activity around the Phulbari border crossing after Awami League leaders claimed Sheikh Hasina aims to return to Bangladesh by December 31.",
+    "keyPointsBn": [
+      "৩১ ডিসেম্বরের মধ্যে শেখ হাসিনার প্রত্যাবর্তনের দাবি আওয়ামী লীগ নেতাদের",
+      "শিলিগুড়ির ফুলবাড়ি সীমান্তে রাজনৈতিক ও নিরাপত্তা তৎপরতা বৃদ্ধি",
+      "সীমান্তবর্তী বাণিজ্যে যেন কোনো প্রভাব না পড়ে সেদিকে নজর প্রশাসনের"
+    ],
+    "keyPointsEn": [
+      "Awami League leaders claim Sheikh Hasina plans to return by December 31",
+      "Political buzz and security monitoring escalate around Siliguri's Phulbari border",
+      "Authorities work to keep cross-border trade corridors unaffected"
+    ],
+    "category": "politics",
+    "categoryLabelBn": "রাজনীতি ও শাসনব্যবস্থা",
+    "categoryLabelEn": "Politics & Governance",
+    "sentiment": "neutral",
+    "sentimentReasonBn": "শিলিগুড়ি সীমান্তের রাজনৈতিক তৎপরতা ও ৩১ ডিসেম্বরের সময়সীমা নিয়ে সংবাদ প্রতিবেদন।",
+    "sentimentReasonEn": "Regional reporting from Siliguri on December 31 return claims.",
+    "source": {
+      "name": "Jagran",
+      "bureau": "Siliguri",
+      "language": "Hindi",
+      "originalUrl": "https://www.jagran.com/west-bengal/siliguri-sheikh-hasina-return-to-bangladesh-by-december-31-awami-league-visits-phulbari-border-40460751.html",
+      "originalHeadline": "शेख हसीना की 31 दिसंबर तक वतन वापसी का दावा, फूलबाड़ी सीमा पर बढ़ी राजनीतिक हलचल",
+      "scannedAt": "2026-12-07T14:05:00.000Z"
+    },
+    "publishedAt": "2026-12-07T10:30:00.000Z",
+    "readTimeBn": "৩ মিনিট পড়া",
+    "readTimeEn": "3 min read",
+    "imageUrl": "/images/sheikh-hasina-feature.jpg",
+    "mediaFormat": "rss",
+    "isLeadStory": false,
+    "isTrending": false,
+    "isBreaking": false,
+    "tags": [
+      "Jagran",
+      "Siliguri Bureau",
+      "Phulbari",
+      "December 31",
+      "Sheikh Hasina"
+    ]
+  },
+  {
+    "id": "news-20261207-007",
+    "slug": "bhaskar-sheikh-hasina-bangladesh-motherland-india-pressure-statement",
+    "title": "शेख हसीना बोलीं- बांग्लादेश मेरी मातृभूमि, वापस जरूर लौटूंगी: मेरी वजह से भारत पर दबाव न पड़े - Dainik Bhaskar",
+    "englishTitle": "Dainik Bhaskar: Sheikh Hasina Says Bangladesh Is Her Motherland, Adds She Does Not Want India Pressured Over Her",
+    "banglaTitle": "বাংলাদেশ আমার মাতৃভূমি, অবশ্যই ফিরব; আমার কারণে ভারতের ওপর কোনো চাপ পড়ুক তা চাই না: দৈনিক ভাস্করে শেখ হাসিনা",
+    "summaryBn": "দৈনিক ভাস্করের প্রতিবেদনে প্রকাশিত এক সাক্ষাৎকারে শেখ হাসিনা বলেছেন, বাংলাদেশ তাঁর মাতৃভূমি এবং তিনি অবশ্যই দেশে ফিরবেন। তিনি আরও বলেন, তাঁর অবস্থানের কারণে ভারতের ওপর কোনো কূটনৈতিক বা রাজনৈতিক চাপ পড়ুক তা তিনি চান না।",
+    "summaryEn": "Dainik Bhaskar highlights remarks from Sheikh Hasina affirming that Bangladesh is her motherland and she intends to return, while expressing that she does not wish for New Delhi to face diplomatic pressure on her account.",
+    "keyPointsBn": [
+      "বাংলাদেশ আমার মাতৃভূমি, অবশ্যই ফিরে যাব—দৃঢ় বার্তা শেখ হাসিনার",
+      "নিজের অবস্থানের কারণে ভারতের ওপর অযাচিত কূটনৈতিক চাপ চান না বলে মন্তব্য",
+      "বাংলাদেশে গণতান্ত্রিক অধিকার ও আইনের শাসন ফেরানোর আহ্বান"
+    ],
+    "keyPointsEn": [
+      "Sheikh Hasina reiterates determination to return to her motherland Bangladesh",
+      "States she does not want India to bear diplomatic pressure over her stay",
+      "Calls for restoring democratic norms and rule of law in Dhaka"
+    ],
+    "category": "diplomacy",
+    "categoryLabelBn": "কূটনীতি ও ভূ-রাজনীতি",
+    "categoryLabelEn": "Diplomacy & Geopolitics",
+    "sentiment": "neutral",
+    "sentimentReasonBn": "শেখ হাসিনার বক্তব্য ও ভারত-বাংলাদেশ কূটনৈতিক সংবেদনশীলতার ভারসাম্যপূর্ণ উপস্থাপনা।",
+    "sentimentReasonEn": "Balanced coverage of Sheikh Hasina's remarks regarding India and her return.",
+    "source": {
+      "name": "Dainik Bhaskar",
+      "bureau": "Delhi",
+      "language": "Hindi",
+      "originalUrl": "https://www.bhaskar.com/international/news/sheikh-hasina-bangladesh-return-statement-india-tensions-interview-139900457.html",
+      "originalHeadline": "शेख हसीना बोलीं- बांग्लादेश मेरी मातृभूमि, वापस जरूर लौटूंगी: मेरी वजह से भारत पर दबाव न पड़े",
+      "scannedAt": "2026-12-07T14:05:00.000Z"
+    },
+    "publishedAt": "2026-12-07T10:00:00.000Z",
+    "readTimeBn": "৩ মিনিট পড়া",
+    "readTimeEn": "3 min read",
+    "imageUrl": "/images/sheikh-hasina-feature.jpg",
+    "mediaFormat": "rss",
+    "isLeadStory": false,
+    "isTrending": false,
+    "isBreaking": false,
+    "tags": [
+      "Dainik Bhaskar",
+      "Sheikh Hasina",
+      "Diplomacy",
+      "India"
+    ]
+  },
+  {
+    "id": "news-20261207-008",
+    "slug": "navbharat-times-cooch-behar-changrabandha-land-port-importance-hasina",
+    "title": "शेख हसीना की बांग्लादेश वापसी की चर्चा में जुड़ा चांगराबंधा का नाम, इस लैंड पोर्ट का महत्व - Navbharat Times",
+    "englishTitle": "Navbharat Times: Cooch Behar's Changrabandha Land Port Gains Strategic Focus Amid Hasina Return Talks",
+    "banglaTitle": "হাসিনার ফেরার আলোচনায় কেন গুরুত্বপূর্ণ হয়ে উঠল কোচবিহারের চ্যাংরাবান্ধা স্থলবন্দর? নবভারত টাইমস",
+    "summaryBn": "নবভারত টাইমসের প্রতিবেদনে কোচবিহারের চ্যাংরাবান্ধা স্থলবন্দরের ভৌগোলিক ও বাণিজ্যিক গুরুত্ব তুলে ধরা হয়েছে। ভারত, বাংলাদেশ ও ভুটানের মধ্যে গুরুত্বপূর্ণ এই বাণিজ্যিক করিডোর শেখ হাসিনার সম্ভাব্য প্রত্যাবর্তন ঘিরে এখন সবার নজরে।",
+    "summaryEn": "Navbharat Times explains the strategic geography and trade significance of the Changrabandha land port in Cooch Behar as it enters spotlight over Sheikh Hasina's potential overland return route.",
+    "keyPointsBn": [
+      "ভারত-বাংলাদেশ-ভুটান ত্রিদেশীয় বাণিজ্যের অন্যতম কেন্দ্র চ্যাংরাবান্ধা",
+      "স্থলপথে প্রত্যাবর্তনের জল্পনায় এই বন্দরের নিরাপত্তা ও কৌশলগত গুরুত্ব বৃদ্ধি",
+      "সীমান্ত বাণিজ্যের স্বাভাবিক গতি বজায় রাখতে প্রশাসনের তৎপরতা"
+    ],
+    "keyPointsEn": [
+      "Changrabandha serves as a vital India-Bangladesh-Bhutan transit hub",
+      "Overland return rumors elevate security focus on the Cooch Behar port",
+      "Authorities aim to ensure smooth cross-border freight movement"
+    ],
+    "category": "trade",
+    "categoryLabelBn": "অর্থনীতি ও বাণিজ্য",
+    "categoryLabelEn": "Trade & Economy",
+    "sentiment": "neutral",
+    "sentimentReasonBn": "স্থলবন্দরের বাণিজ্যিক ও ভৌগোলিক গুরুত্ব নিয়ে তথ্যসমৃদ্ধ প্রতিবেদন।",
+    "sentimentReasonEn": "Informative explainer on Changrabandha's commercial and strategic value.",
+    "source": {
+      "name": "Navbharat Times",
+      "bureau": "Mumbai",
+      "language": "Hindi",
+      "originalUrl": "https://navbharattimes.indiatimes.com/india/sheikh-hasina-bangladesh-return-bengal-cooch-behar-changrabandha-land-port-importance/articleshow/136521422.cms",
+      "originalHeadline": "शेख हसीना की बांग्लादेश वापसी की चर्चा में जुड़ा चांगराबंधा का नाम, इस लैंड पोर्ट का महत्व",
+      "scannedAt": "2026-12-07T14:05:00.000Z"
+    },
+    "publishedAt": "2026-12-07T09:30:00.000Z",
+    "readTimeBn": "৩ মিনিট পড়া",
+    "readTimeEn": "3 min read",
+    "imageUrl": "/images/sheikh-hasina-feature.jpg",
+    "mediaFormat": "rss",
+    "isLeadStory": false,
+    "isTrending": false,
+    "isBreaking": false,
+    "tags": [
+      "Navbharat Times",
+      "Changrabandha",
+      "Mumbai Bureau",
+      "Trade",
+      "Sheikh Hasina"
+    ]
+  },
+  {
+    "id": "news-20261207-009",
+    "slug": "youtube-hasina-return-quiet-bengal-border-port-sleepless-nights-dhaka",
+    "title": "Hasina's Return: This Quiet Bengal Border Port Giving Rahman's Bangladesh Govt Sleepless Nights | YouTube Dispatch",
+    "englishTitle": "YouTube Video: Quiet Bengal Border Port Sparks Security Concern for Tarique Rahman Government",
+    "banglaTitle": "বাংলার এই শান্ত স্থলবন্দর নিয়েই কেন ঘুম উড়েছে তারেক রহমান সরকারের? ভিডিও প্রতিবেদন",
+    "summaryBn": "ভারতীয় ইংরেজি সংবাদমাধ্যমের ভিডিও প্রতিবেদনে দেখানো হয়েছে, পশ্চিমবঙ্গের চ্যাংরাবান্ধা ও ফুলবাড়ি স্থলবন্দর দিয়ে শেখ হাসিনার সম্ভাব্য প্রত্যাবর্তনের খবরে ঢাকার অন্তর্বর্তী সরকারের মধ্যে ব্যাপক উদ্বেগ তৈরি হয়েছে।",
+    "summaryEn": "This Indian English video dispatch examines how Awami League inspections at quiet West Bengal border crossings have raised alarm within Tarique Rahman's administration in Dhaka.",
+    "keyPointsBn": [
+      "চ্যাংরাবান্ধা সীমান্ত পরিদর্শন ঘিরে ঢাকায় প্রশাসনিক উদ্বেগ",
+      "বাংলাদেশ সীমান্তে বিজিবি ও আইনশৃঙ্খলা বাহিনীর সতর্কতা বৃদ্ধি",
+      "ভারত-বাংলাদেশ সীমান্ত করিডোরের কৌশলগত গুরুত্ব বিশ্লেষণ"
+    ],
+    "keyPointsEn": [
+      "Border crossing inspections trigger security jitters in Dhaka",
+      "BGB boosts deployment on the Bangladeshi side of North Bengal ports",
+      "Video analysis of strategic frontier corridors"
+    ],
+    "category": "border",
+    "categoryLabelBn": "সীমান্ত ও নিরাপত্তা",
+    "categoryLabelEn": "Border & Security",
+    "sentiment": "neutral",
+    "sentimentReasonBn": "সীমান্ত নিরাপত্তা ও রাজনৈতিক পরিস্থিতি নিয়ে ভিডিও বিশ্লেষণ।",
+    "sentimentReasonEn": "Video dispatch analyzing border security developments.",
+    "source": {
+      "name": "India Today",
+      "bureau": "Delhi",
+      "language": "English",
+      "originalUrl": "https://www.youtube.com/watch?v=kpNWDpE9fvY",
+      "originalHeadline": "Hasina's Return: This Quiet Bengal Border Port Giving Rahman's Bangladesh Govt Sleepless Nights",
+      "scannedAt": "2026-12-07T14:05:00.000Z"
+    },
+    "publishedAt": "2026-12-07T09:00:00.000Z",
+    "readTimeBn": "৩ মিনিট ভিডিও",
+    "readTimeEn": "3 min video",
+    "imageUrl": "https://i.ytimg.com/vi/kpNWDpE9fvY/hqdefault.jpg",
+    "mediaFormat": "youtube",
+    "videoUrl": "https://www.youtube.com/watch?v=kpNWDpE9fvY",
+    "isLeadStory": false,
+    "isTrending": false,
+    "isBreaking": false,
+    "tags": [
+      "YouTube Video",
+      "ভিডিও রিপোর্ট",
+      "Changrabandha",
+      "Sheikh Hasina",
+      "Border"
+    ]
+  },
+  {
+    "id": "news-20261207-010",
+    "slug": "instagram-sheikh-hasina-december-end-return-homecoming-or-trap",
+    "title": "Is Sheikh Hasina’s gambit of returning to Bangladesh by December-end a homecoming or trap? - Visual Dispatch",
+    "englishTitle": "Instagram Visual Journalism: Assessing Sheikh Hasina's Year-End Return Gambit",
+    "banglaTitle": "ডিসেম্বরের শেষে শেখ হাসিনার বাংলাদেশে ফেরার চাল—স্বদেশ প্রত্যাবর্তন নাকি কৌশলগত ফাঁদ? ইনস্টাগ্রাম পোস্ট",
+    "summaryBn": "ভারতীয় ভিজ্যুয়াল জার্নালিজম প্ল্যাটফর্মের ইনস্টাগ্রাম প্রতিবেদনে বিশ্লেষণ করা হয়েছে, ডিসেম্বরের শেষে শেখ হাসিনার দেশে ফেরার ঘোষণা তাঁর রাজনৈতিক প্রত্যাবর্তনের সুযোগ তৈরি করবে নাকি অন্তর্বর্তী সরকারের আইনি ফাঁদে পরিণত হবে।",
+    "summaryEn": "An Instagram visual journalism dispatch breaks down the high-stakes political calculus behind Sheikh Hasina's push to return to Bangladesh before the end of December.",
+    "keyPointsBn": [
+      "ডিসেম্বরের শেষে শেখ হাসিনার প্রত্যাবর্তনের রাজনৈতিক ঝুঁকি ও সম্ভাবনা",
+      "ঢাকার আদালতের পরোয়ানা এবং দলীয় কর্মীদের মনোবল চাঙা করার সমীকরণ",
+      "সামাজিক মাধ্যমে দক্ষিণ এশিয়ার পাঠকদের ব্যাপক আগ্রহ"
+    ],
+    "keyPointsEn": [
+      "Analyzes political risks and upside of Hasina's year-end return bid",
+      "Weighs Dhaka's legal warrants against Awami League grassroots mobilization",
+      "High audience engagement across Indian visual news platforms"
+    ],
+    "category": "politics",
+    "categoryLabelBn": "রাজনীতি ও শাসনব্যবস্থা",
+    "categoryLabelEn": "Politics & Governance",
+    "sentiment": "neutral",
+    "sentimentReasonBn": "ভিজ্যুয়াল সাংবাদিকতার মাধ্যমে জটিল রাজনৈতিক সমীকরণের সংক্ষিপ্ত উপস্থাপনা।",
+    "sentimentReasonEn": "Concise visual journalism examining complex political dynamics.",
+    "source": {
+      "name": "India Today (Instagram)",
+      "bureau": "Mumbai",
+      "language": "English",
+      "originalUrl": "https://www.instagram.com/p/Dgom0QOisY8/",
+      "originalHeadline": "Is Sheikh Hasina’s gambit of returning to Bangladesh by December-end a homecoming or trap?",
+      "scannedAt": "2026-12-07T14:05:00.000Z"
+    },
+    "publishedAt": "2026-12-07T08:30:00.000Z",
+    "readTimeBn": "১ মিনিট পোস্ট",
+    "readTimeEn": "1 min read",
+    "imageUrl": "/images/sheikh-hasina-feature.jpg",
+    "mediaFormat": "instagram",
+    "instagramEmbedUrl": "https://www.instagram.com/p/Dgom0QOisY8/embed",
+    "isLeadStory": false,
+    "isTrending": false,
+    "isBreaking": false,
+    "tags": [
+      "Instagram Post",
+      "Visual Journalism",
+      "Sheikh Hasina",
+      "Mumbai Bureau"
+    ]
+  },
+  {
+    "id": "news-20261207-011",
+    "slug": "assam-tribune-bangladesh-key-source-smuggled-gold-india-dri",
+    "title": "Bangladesh emerges as key source of smuggled gold in India, 23% of seizures traced to it: DRI - The Assam Tribune",
+    "englishTitle": "The Assam Tribune: DRI Flags Bangladesh Route Behind 23% of Gold Smuggling Seizures in India",
+    "banglaTitle": "ভারতে স্বর্ণ চোরাচালানের ২৩ শতাংশই বাংলাদেশ সীমান্ত দিয়ে আসছে, ডিআরআই-এর প্রতিবেদনে উদ্বেগ: দ্য আসাম ট্রিবিউন",
+    "summaryBn": "দ্য আসাম ট্রিবিউনের প্রতিবেদনে ভারতের ডিরেক্টরেট অব রেভিনিউ ইন্টেলিজেন্স (ডিআরআই)-এর বার্ষিক তথ্যের উদ্ধৃতি দিয়ে জানানো হয়েছে, ভারতে জব্দ হওয়া চোরাচালানকৃত স্বর্ণের ২৩ শতাংশের উৎস বাংলাদেশ সীমান্ত। আসাম, ত্রিপুরা ও পশ্চিমবঙ্গ সীমান্তে চোরাচালান রোধে নজরদারি বাড়ানো হয়েছে।",
+    "summaryEn": "The Assam Tribune reports that India's Directorate of Revenue Intelligence (DRI) traced 23% of smuggled gold seizures to border corridors connected with Bangladesh, prompting tighter customs vigilance across Assam and Northeast frontiers.",
+    "keyPointsBn": [
+      "ভারতে জব্দ হওয়া চোরাই স্বর্ণের ২৩ শতাংশ বাংলাদেশ রুট দিয়ে প্রবেশ করছে: ডিআরআই",
+      "আসাম ও উত্তর-পূর্ব ভারতের সীমান্ত চেকপোস্টগুলোতে নজরদারি বৃদ্ধি",
+      "অবৈধ অর্থপ্রবাহ ও সীমান্ত অপরাধ দমনে বিশেষ অভিযান"
+    ],
+    "keyPointsEn": [
+      "DRI annual report links 23% of Indian gold seizures to Bangladesh border routes",
+      "Customs and border agencies step up checks across Assam and Northeast India",
+      "Crackdown targets cross-border smuggling syndicates"
+    ],
+    "category": "trade",
+    "categoryLabelBn": "অর্থনীতি ও বাণিজ্য",
+    "categoryLabelEn": "Trade & Economy",
+    "sentiment": "negative",
+    "sentimentReasonBn": "সীমান্ত দিয়ে স্বর্ণ চোরাচালান বৃদ্ধি দ্বিপাক্ষিক বাণিজ্য ও নিরাপত্তার জন্য নেতিবাচক।",
+    "sentimentReasonEn": "Rising cross-border gold smuggling harms bilateral trade integrity and border security.",
+    "source": {
+      "name": "Assam Tribune",
+      "bureau": "Assam",
+      "language": "English",
+      "originalUrl": "https://assamtribune.com/national/bangladesh-emerges-as-key-source-of-smuggled-gold-in-india-23-of-seizures-traced-to-it-dri-1623605",
+      "originalHeadline": "Bangladesh emerges as key source of smuggled gold in India, 23% of seizures traced to it: DRI",
+      "scannedAt": "2026-12-07T14:05:00.000Z"
+    },
+    "publishedAt": "2026-12-05T14:00:00.000Z",
+    "readTimeBn": "৩ মিনিট পড়া",
+    "readTimeEn": "3 min read",
+    "imageUrl": "/images/india-bangladesh-trade-land-port.jpg",
+    "mediaFormat": "rss",
+    "isLeadStory": false,
+    "isTrending": false,
+    "isBreaking": false,
+    "tags": [
+      "Assam Tribune",
+      "Assam Bureau",
+      "DRI",
+      "Gold Smuggling",
+      "Border Trade"
+    ]
+  },
+  {
+    "id": "news-20261207-012",
+    "slug": "tripura-times-bangladesh-cultural-group-urges-repeal-kalima-directive",
+    "title": "Bangladesh cultural group urges repeal of Kalima directive - Tripura Times",
+    "englishTitle": "Tripura Times: Cultural Organizations in Bangladesh Call for Repeal of School Kalima Directive",
+    "banglaTitle": "শিক্ষাপ্রতিষ্ঠানে কালেমা সংক্রান্ত নির্দেশনা বাতিলের দাবি বাংলাদেশের সাংস্কৃতিক জোটের: ত্রিপুরা টাইমস",
+    "summaryBn": "ত্রিপুরা টাইমসের প্রতিবেদনে বলা হয়েছে, বাংলাদেশের প্রগতিশীল সাংস্কৃতিক সংগঠনগুলো শিক্ষাপ্রতিষ্ঠানে ধর্মীয় নির্দেশনা সংক্রান্ত সাম্প্রতিক সার্কুলার বাতিলের দাবি জানিয়েছে। অসাম্প্রদায়িক শিক্ষা ব্যবস্থা ও সাংস্কৃতিক বহুত্ববাদ রক্ষার আহ্বান জানিয়েছেন বিশিষ্ট নাগরিকরা।",
+    "summaryEn": "Tripura Times reports that progressive cultural groups in Bangladesh have urged authorities to withdraw a controversial directive requiring Kalima recitation in educational institutions, calling for the preservation of secular education.",
+    "keyPointsBn": [
+      "শিক্ষাপ্রতিষ্ঠানে ধর্মীয় নির্দেশনা বাতিলের দাবিতে বাংলাদেশের সাংস্কৃতিক জোটের বিবৃতি",
+      "অসাম্প্রদায়িক শিক্ষানীতি ও সংখ্যালঘু শিক্ষার্থীদের অধিকার সুরক্ষার আহ্বান",
+      "সীমান্তবর্তী ত্রিপুরার সাংস্কৃতিক ও নাগরিক মহলেও বিষয়টি নিয়ে আলোচনা"
+    ],
+    "keyPointsEn": [
+      "Cultural groups demand repeal of religious directive in Bangladeshi schools",
+      "Advocates stress secular educational values and minority inclusion",
+      "Issue draws attention among cultural circles in neighboring Tripura"
+    ],
+    "category": "culture",
+    "categoryLabelBn": "সংস্কৃতি ও সমাজ",
+    "categoryLabelEn": "Culture & Society",
+    "sentiment": "negative",
+    "sentimentReasonBn": "শিক্ষাঙ্গনে অসাম্প্রদায়িক পরিবেশ নিয়ে উদ্বেগজনক সাংস্কৃতিক বিতর্ক।",
+    "sentimentReasonEn": "Concerns over secularism and pluralism in Bangladesh's education sector.",
+    "source": {
+      "name": "Tripura Times",
+      "bureau": "Tripura",
+      "language": "English",
+      "originalUrl": "https://tripuratimes.com/ttimes/bangladesh-cultural-group-urges-repeal-of-kalima-directive-43617.html",
+      "originalHeadline": "Bangladesh cultural group urges repeal of Kalima directive",
+      "scannedAt": "2026-12-07T14:05:00.000Z"
+    },
+    "publishedAt": "2026-12-05T12:30:00.000Z",
+    "readTimeBn": "৩ মিনিট পড়া",
+    "readTimeEn": "3 min read",
+    "imageUrl": "/images/dhakeshwari-national-temple-dhaka.jpg",
+    "mediaFormat": "rss",
+    "isLeadStory": false,
+    "isTrending": false,
+    "isBreaking": false,
+    "tags": [
+      "Tripura Times",
+      "Tripura Bureau",
+      "Culture",
+      "Secularism",
+      "Education"
+    ]
+  },
   {
     "id": "news-20261126-001",
     "slug": "ndtv-ex-pentagon-official-warns-tarique-rahman-ahead-of-hasina-return",
@@ -361,7 +938,7 @@ export const SCANNED_NEWS_ITEMS: NewsItem[] = [
     "readTimeEn": "3 min read",
     "imageUrl": "/images/sheikh-hasina-feature.jpg",
     "mediaFormat": "rss",
-    "isLeadStory": true,
+    "isLeadStory": false,
     "isTrending": true,
     "isBreaking": true,
     "tags": [
